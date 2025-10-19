@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "env": {
+    "DATABASE_URL": "",
+    "NEXTAUTH_URL": "",
+    "NEXTAUTH_SECRET": "",
+    "SUPABASE_URL": "",
+    "SUPABASE_ANON_KEY": "",
+    "AI_API_KEY": ""
+  }
+}
